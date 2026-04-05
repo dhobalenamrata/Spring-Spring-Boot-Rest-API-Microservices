@@ -1,0 +1,15 @@
+package com.nit.service;
+
+import java.util.List;
+
+import com.nit.entity.Doctor;
+
+public class DoctorMgmtServiceImpl implements IDoctorMgmtService {
+
+	@Override
+	public List<Doctor> showAllDoctors() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

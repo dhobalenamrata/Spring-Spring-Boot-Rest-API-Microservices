@@ -1,0 +1,9 @@
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:00:47 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/delete/2 HTTP/1.1" 405 163
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:01:32 +0530] "DELETE /BootRestProj09-MiniProject-ActorAPI/actor-api/delete/2 HTTP/1.1" 200 27
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:01:42 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/all HTTP/1.1" 200 348
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:52:44 +0530] "DELETE /BootRestProj09-MiniProject-ActorAPI/actor-api/delete/555555/666666 HTTP/1.1" 404 683
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:53:07 +0530] "DELETE /BootRestProj09-MiniProject-ActorAPI/actor-api/delete/455555.0/666666.0 HTTP/1.1" 404 683
+127.0.0.1 - - [07/Dec/2025:17:54:29 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:54:30 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:54:53 +0530] "DELETE /BootRestProj09-MiniProject-ActorAPI/actor-api/delete/455555.0/666666.0 HTTP/1.1" 200 30
+0:0:0:0:0:0:0:1 - - [07/Dec/2025:17:55:05 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/all HTTP/1.1" 200 12

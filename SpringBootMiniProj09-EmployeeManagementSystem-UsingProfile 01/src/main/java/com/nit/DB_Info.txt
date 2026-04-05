@@ -1,0 +1,5 @@
+*********** Properties Details ***********
+	Bean IDs of DAO 	
+1. sqlConf
+2. orclConfig
+

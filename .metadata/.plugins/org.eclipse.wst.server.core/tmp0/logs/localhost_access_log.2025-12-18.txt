@@ -1,0 +1,11 @@
+127.0.0.1 - - [18/Dec/2025:19:15:09 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:15:10 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/ HTTP/1.1" 500 30
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:15:10 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:17:32 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 12
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:32:21 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 12
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:51:19 +0530] "POST /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/register HTTP/1.1" 201 34
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:51:43 +0530] "POST /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/register HTTP/1.1" 500 361
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:52:43 +0530] "POST /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/find/ HTTP/1.1" 500 56
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:52:51 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/find/ HTTP/1.1" 500 56
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:52:57 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/find/21 HTTP/1.1" 200 120
+0:0:0:0:0:0:0:1 - - [18/Dec/2025:19:53:01 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/find/22 HTTP/1.1" 500 23

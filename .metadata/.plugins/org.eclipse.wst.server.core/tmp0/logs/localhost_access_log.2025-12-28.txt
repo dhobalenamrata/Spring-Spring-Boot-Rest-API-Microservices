@@ -1,0 +1,13 @@
+0:0:0:0:0:0:0:1 - - [28/Dec/2025:00:16:46 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/swagger-initializer.js HTTP/1.1" 404 840
+127.0.0.1 - - [28/Dec/2025:00:30:20 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+127.0.0.1 - - [28/Dec/2025:00:30:26 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+127.0.0.1 - - [28/Dec/2025:00:31:40 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+127.0.0.1 - - [28/Dec/2025:00:32:40 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+127.0.0.1 - - [28/Dec/2025:00:33:15 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+127.0.0.1 - - [28/Dec/2025:00:35:19 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [28/Dec/2025:00:35:20 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/ HTTP/1.1" 500 42
+127.0.0.1 - - [28/Dec/2025:00:35:39 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+0:0:0:0:0:0:0:1 - - [28/Dec/2025:01:06:51 +0530] "POST /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/register HTTP/1.1" 201 34
+0:0:0:0:0:0:0:1 - - [28/Dec/2025:01:07:33 +0530] "POST /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 500 60
+0:0:0:0:0:0:0:1 - - [28/Dec/2025:01:07:41 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 234
+127.0.0.1 - - [28/Dec/2025:01:13:25 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 234

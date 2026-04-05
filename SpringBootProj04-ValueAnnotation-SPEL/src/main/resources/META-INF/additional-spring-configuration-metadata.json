@@ -1,0 +1,41 @@
+{"properties": [
+  {
+    "name": "menu.dosa-rate",
+    "type": "java.lang.String",
+    "description": "A description for 'menu.dosa-rate'"
+  },
+  {
+    "name": "menu.idly-rate",
+    "type": "java.lang.String",
+    "description": "A description for 'menu.idly-rate'"
+  },
+  {
+    "name": "menu.poha-rate",
+    "type": "java.lang.String",
+    "description": "A description for 'menu.poha-rate'"
+  },
+  {
+    "name": "menu.vp-rate",
+    "type": "java.lang.String",
+    "description": "A description for 'menu.vp-rate'"
+  },
+  {
+    "name": "hotel.name",
+    "type": "java.lang.String",
+    "description": "A description for 'hotel.name'"
+  },
+  {
+    "name": "customer.name",
+    "type": "java.lang.String",
+    "description": "A description for 'customer.name'"
+  },
+  {
+    "name": "hotel.contact",
+    "type": "java.lang.String",
+    "description": "A description for 'hotel.contact'"
+  },{
+    "name": "hotel.addr",
+    "type": "java.lang.String",
+    "description": "A description for 'hotel.addr'"
+  }
+]}

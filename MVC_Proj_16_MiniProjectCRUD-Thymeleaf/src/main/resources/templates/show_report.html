@@ -1,0 +1,46 @@
+<html xmlns:th="http://www.thymeleaf.org">
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Insert title here</title>
+	</head>
+	<body>	
+	<!-- 16April 58:50 -->
+		<h1 align="center">Doctors Report Page</h1>
+			<div th:if="${!allDoctors.empty}">
+				<table border="1" align="center" bgcolor="yellow">
+					<tr bgcolor="green">
+						<th>doctorId</th>
+						<th>doctorName</th>
+						<th>doctorIncome</th>
+						<th>doctorSpecification</th>
+						<th>Operations</th>
+					</tr>
+						<tr th:each="doc:${allDoctors}">
+							<td><span th:text="${doc.doc_id}" /></td>
+							<td><span th:text="${doc.doc_name}" /></td>
+							<td><span th:text="${doc.income}" /></td>
+							<td><span th:text="${doc.doc_specification}" /></td>
+							<td>
+								<a th:href="@{/doctor-api/edit(no=${doc.doc_id})}">edit</a>
+								&nbsp;&nbsp;
+								<a th:href="@{/doctor-api/delete(no=${doc.doc_id})}" onclick="return confirm('Are u sure u want to delete this record ?')" >delete</a>
+							</td>
+						</tr>
+				</table>
+			</div>
+			
+			<div th:if="${allDoctors.empty}">
+				<h1 style="color:red;text-align:center">Record not found</h1>
+			</div>
+			
+		<span th:if="${!#strings.isEmpty(resultMsg)}">
+			<h1 style="color: green;text-align:center">${resultMsg}</h1>
+		</span>
+		<h3 align="center"><a th:href="@{/doctor-api/register}">Register Doctor</a></h3>
+		
+		<h3 align="center"><a th:href="@{/doctor-api/home}">Back to Home</a></h3>
+	</body>
+</html>

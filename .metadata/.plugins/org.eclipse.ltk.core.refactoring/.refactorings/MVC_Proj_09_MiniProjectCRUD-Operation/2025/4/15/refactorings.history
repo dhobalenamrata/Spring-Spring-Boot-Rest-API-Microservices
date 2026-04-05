@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MVC_Proj_09_MiniProjectCRUDOperation/src/main/webapp/img&apos; to &apos;images&apos;" description="Rename resource &apos;img&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/img" name="images" stamp="1744052610605" updateReferences="true"/>
+</session>

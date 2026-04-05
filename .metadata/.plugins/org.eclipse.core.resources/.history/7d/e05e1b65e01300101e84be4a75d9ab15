@@ -1,0 +1,4 @@
+spring.application.name=MVC_Proj_09_MiniProjectCRUDOperation
+
+# JDBC properties for DataSource Configuration
+spring.datasource.driver-class-name=oracle.jdbc.OracleDriver

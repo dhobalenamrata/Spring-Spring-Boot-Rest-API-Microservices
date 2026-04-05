@@ -1,0 +1,14 @@
+package com.nit.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="JPA_DOCTOR_INFO")
+public class Doctor {
+	private Integer doc_id;
+	private String doc_name;
+	private Float income;
+	private String doc_specification;
+	
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;BootMVCProj06_FormDataBinding&apos; to &apos;BootMVCProj06_FormDataBinding-usingHTMLTags&apos;" description="Rename resource &apos;BootMVCProj06_FormDataBinding&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/BootMVCProj06_FormDataBinding" name="BootMVCProj06_FormDataBinding-usingHTMLTags" stamp="1759248252644" updateReferences="true"/>
+</session>

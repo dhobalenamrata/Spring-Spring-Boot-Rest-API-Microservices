@@ -1,0 +1,5 @@
+#Tomcat publish data
+#Tue Jan 06 20:34:54 IST 2026
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\namra\\.m2\\repository\\org\\apache\\tomcat\\tomcat-jasper-el\\11.0.5\\tomcat-jasper-el-11.0.5.jar=WEB-INF/lib/tomcat-jasper-el-11.0.5.jar
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\namra\\.m2\\repository\\org\\apache\\tomcat\\tomcat-jasper\\11.0.5\\tomcat-jasper-11.0.5.jar=WEB-INF/lib/tomcat-jasper-11.0.5.jar
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\namra\\.m2\\repository\\org\\springframework\\spring-web\\6.2.12\\spring-web-6.2.12.jar=WEB-INF/lib/spring-web-6.2.12.jar

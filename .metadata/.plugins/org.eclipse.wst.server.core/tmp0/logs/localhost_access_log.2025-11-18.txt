@@ -1,0 +1,9 @@
+127.0.0.1 - - [18/Nov/2025:17:15:07 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:15:08 +0530] "GET /BootRestProj08-PathVariables/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:15:08 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:15:18 +0530] "GET /BootRestProj08-PathVariables/report/no/name HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:15:29 +0530] "GET /BootRestProj08-PathVariables/student-api/report/no/name HTTP/1.1" 200 10
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:15:41 +0530] "GET /BootRestProj08-PathVariables/student-api/report/101/rajesh HTTP/1.1" 200 10
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:19:20 +0530] "GET /BootRestProj08-PathVariables/student-api/report/no/rajesh HTTP/1.1" 200 10
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:19:30 +0530] "GET /BootRestProj08-PathVariables/student-api/report/no/nammee HTTP/1.1" 200 10
+0:0:0:0:0:0:0:1 - - [18/Nov/2025:17:19:37 +0530] "GET /BootRestProj08-PathVariables/student-api/report/no/name HTTP/1.1" 200 10

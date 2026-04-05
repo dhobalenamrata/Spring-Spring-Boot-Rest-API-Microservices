@@ -1,0 +1,11 @@
+package com.nit.dao;
+
+public class HospitalDAO implements IHospitalDAO {
+
+	@Override
+	public int insertData() throws Exception {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+}

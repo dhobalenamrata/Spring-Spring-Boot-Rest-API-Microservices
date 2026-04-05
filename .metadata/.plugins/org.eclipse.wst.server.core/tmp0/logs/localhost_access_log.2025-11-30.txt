@@ -1,0 +1,9 @@
+127.0.0.1 - - [30/Nov/2025:12:32:03 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:32:04 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:35:17 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:35:32 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/get/6 HTTP/1.1" 404 151
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:36:01 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/get/6 HTTP/1.1" 404 151
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:36:08 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/get/'6' HTTP/1.1" 404 153
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:36:34 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/'6' HTTP/1.1" 400 156
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:36:39 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/6 HTTP/1.1" 200 123
+0:0:0:0:0:0:0:1 - - [30/Nov/2025:12:37:18 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/9 HTTP/1.1" 500 44

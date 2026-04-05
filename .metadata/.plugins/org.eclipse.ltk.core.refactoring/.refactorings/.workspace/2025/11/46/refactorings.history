@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;BootRestProj04-ProviderApp-SendingXMLData2&apos; to &apos;BootRestProj04-ProviderApp-SendingXMLData&apos;" description="Rename resource &apos;BootRestProj04-ProviderApp-SendingXMLData2&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/BootRestProj04-ProviderApp-SendingXMLData2" name="BootRestProj04-ProviderApp-SendingXMLData" stamp="1763193417825" updateReferences="true"/>
+</session>

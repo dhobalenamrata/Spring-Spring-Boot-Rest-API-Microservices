@@ -1,0 +1,17 @@
+<%@ page import="java.util.Arrays" %>
+<%@ page isELIgnored="false" %>
+		
+		<h1 style="color:red; text-align:center">Result Page(result.jsp)</h1>
+		
+		
+		<br>
+		<b>Model Attribute values are ::</b>
+		<br><br>
+		<i>Nick names :: <%=Arrays.toString(((String[])request.getAttribute("nickNames"))) %> </i>
+		<br>
+		<i>Friends :: ${friends}</i><br>
+		<i>Phones :: ${phones}</i><br>
+		<i>Id details:: ${friends}</i><br>
+		
+		<a href="./">back to Home</a>
+	

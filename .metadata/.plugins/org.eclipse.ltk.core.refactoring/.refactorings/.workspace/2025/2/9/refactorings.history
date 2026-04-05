@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;Boot_JPA_Proj01&apos;" deleteContents="false" description="Delete resource &apos;Boot_JPA_Proj01&apos;" element1="/Boot_JPA_Proj01" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1740551701980"/>
+</session>

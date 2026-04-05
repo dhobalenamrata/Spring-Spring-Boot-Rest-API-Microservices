@@ -1,0 +1,14 @@
+127.0.0.1 - - [24/Sep/2025:21:14:29 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:21:14:29 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:21:14:30 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:21:15:20 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 737
+127.0.0.1 - - [24/Sep/2025:22:13:28 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:13:29 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:13:35 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 990
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:14:26 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 990
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:14:44 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 990
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:15:59 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 990
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:16:12 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 991
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:17:11 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 991
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:17:17 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 991
+0:0:0:0:0:0:0:1 - - [24/Sep/2025:22:17:59 +0530] "GET /MVC_Proj_05_firstApp-MoreOnDataRendering/report HTTP/1.1" 200 1209

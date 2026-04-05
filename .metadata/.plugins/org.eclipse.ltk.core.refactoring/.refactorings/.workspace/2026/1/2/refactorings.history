@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;BootRestProj12-ConsumerApp-RestTemplate-exchangeMethod&apos; to &apos;BootRestProj13-ConsumerApp-RestTemplate-exchangeMethod&apos;" description="Rename resource &apos;BootRestProj12-ConsumerApp-RestTemplate-exchangeMethod&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/BootRestProj12-ConsumerApp-RestTemplate-exchangeMethod" name="BootRestProj13-ConsumerApp-RestTemplate-exchangeMethod" stamp="1767696906103" updateReferences="true"/>
+</session>

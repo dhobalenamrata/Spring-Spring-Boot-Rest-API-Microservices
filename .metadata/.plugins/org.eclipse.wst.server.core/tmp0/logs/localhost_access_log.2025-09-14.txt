@@ -1,0 +1,9 @@
+127.0.0.1 - - [14/Sep/2025:20:43:53 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:43:54 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/ HTTP/1.1" 200 263
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:43:54 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/img/season-icon.png HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:43:58 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/season HTTP/1.1" 200 297
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:44:05 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/report HTTP/1.1" 200 190
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:44:09 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/report1 HTTP/1.1" 200 190
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:44:17 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/report HTTP/1.1" 200 190
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:44:26 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/report1 HTTP/1.1" 200 190
+0:0:0:0:0:0:0:1 - - [14/Sep/2025:20:44:39 +0530] "GET /MVC_Proj_03_seasonFinderApp-DataRendering/REPORT HTTP/1.1" 200 190

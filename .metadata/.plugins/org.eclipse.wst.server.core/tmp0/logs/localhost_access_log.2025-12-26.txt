@@ -1,0 +1,12 @@
+127.0.0.1 - - [26/Dec/2025:13:38:04 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:05 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/ HTTP/1.1" 500 42
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:19 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/swagger-initializer.js HTTP/1.1" 200 662
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:19 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/v3/api-docs HTTP/1.1" 500 159
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/index.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/swagger-ui.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/index.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/swagger-initializer.js HTTP/1.1" 200 662
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/swagger-ui-bundle.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/swagger-ui-standalone-preset.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/v3/api-docs/swagger-config HTTP/1.1" 200 311
+0:0:0:0:0:0:0:1 - - [26/Dec/2025:13:38:27 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/v3/api-docs HTTP/1.1" 500 159

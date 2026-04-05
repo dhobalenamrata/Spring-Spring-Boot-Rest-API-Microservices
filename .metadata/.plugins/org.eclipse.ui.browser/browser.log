@@ -1,0 +1,312 @@
+
+Apr 01, 2025 11:54:34.58 NEW SESSION
+Apr 01, 2025 11:54:34.59 [7376:20076:0401/115434.578:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 11:54:34.64 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 01, 2025 11:54:34.64 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 01, 2025 11:54:58.00 [7376:2484:0401/115458.000:ERROR:CONSOLE(0)] "[Report Only] Refused to frame 'https://ogs.google.com/' because an ancestor violates the following Content Security Policy directive: "frame-ancestors 'self'".
+Apr 01, 2025 11:54:58.00 ", source:  (0)
+Apr 01, 2025 11:54:58.00 [7376:2484:0401/115458.000:ERROR:CONSOLE(0)] "[Report Only] Refused to frame 'https://ogs.google.com/' because an ancestor violates the following Content Security Policy directive: "frame-ancestors 'self'".
+Apr 01, 2025 11:54:58.00 ", source:  (0)
+Apr 01, 2025 11:55:03.63 [7376:20076:0401/115503.619:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 11:55:03.83 [7376:2484:0401/115503.829:ERROR:interface_endpoint_client.cc(725)] Message 1 rejected by interface blink.mojom.WidgetHost
+Apr 01, 2025 11:55:56.80 [7376:20076:0401/115556.800:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 11:57:50.84 [7376:20076:0401/115750.847:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 12:01:56.94 [12812:13064:0401/120156.944:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 12:01:57.22 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 01, 2025 12:01:57.25 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 01, 2025 12:02:24.03 [12812:13064:0401/120224.039:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 12:03:10.88 [12812:13064:0401/120310.881:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 12:04:49.07 [12812:13064:0401/120449.079:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 12:05:59.63 [12812:13064:0401/120559.631:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Apr 01, 2025 12:11:41.32 [12812:13064:0401/121141.329:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -7
+Apr 01, 2025 12:11:41.74 [12812:13064:0401/121141.746:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 12:17:52.80 [12812:13064:0401/121752.807:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 12:19:58.87 [12812:23208:0401/121958.872:ERROR:device_event_log_impl.cc(202)] [12:19:58.873] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Apr 01, 2025 12:30:29.63 [12812:13064:0401/123029.637:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Apr 01, 2025 12:31:21.03 [12812:13064:0401/123121.035:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Apr 01, 2025 12:45:59.59 [12812:13064:0401/124559.591:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Apr 01, 2025 13:46:41.14 [12812:13064:0401/134636.733:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Apr 01, 2025 13:46:46.08 [12812:13064:0401/134646.085:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Apr 01, 2025 14:00:46.81 [12812:13064:0401/140046.814:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Apr 01, 2025 14:57:09.13 [12812:13064:0401/145709.135:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Apr 01, 2025 15:24:29.64 [12812:13064:0401/152429.639:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Apr 01, 2025 15:49:16.68 [17688:13500:0401/154916.681:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 15:49:17.99 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 01, 2025 15:49:18.04 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 01, 2025 15:49:38.81 [17688:13500:0401/154938.813:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 15:50:37.25 [17688:13500:0401/155037.249:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 15:52:36.83 [17688:13500:0401/155236.836:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 15:56:28.65 [17688:13500:0401/155628.645:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 16:03:23.04 [17688:13500:0401/160323.041:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 01, 2025 16:12:33.26 [17688:20060:0401/161233.267:ERROR:device_event_log_impl.cc(202)] [16:12:33.267] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+
+Apr 03, 2025 24:17:13.96 NEW SESSION
+Apr 03, 2025 24:17:13.97 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 03, 2025 24:17:13.97 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 03, 2025 24:17:14.04 [13152:11200:0403/001714.045:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:17:36.15 [13152:11200:0403/001736.152:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:18:17.09 [13152:11200:0403/001817.090:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:19:40.39 [13152:11200:0403/001940.394:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:23:03.95 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 03, 2025 24:23:03.96 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 03, 2025 24:23:04.05 [5376:25912:0403/002304.054:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:23:33.98 [5376:25912:0403/002333.985:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:25:41.78 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 03, 2025 24:25:41.78 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 03, 2025 24:25:42.06 [16268:1376:0403/002542.061:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:26:10.21 [16268:1376:0403/002610.211:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:27:01.93 [16268:1376:0403/002701.934:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:28:55.40 [16268:1376:0403/002855.408:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 24:31:50.53 [16268:1376:0403/003150.538:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Apr 03, 2025 23:42:00.21 NEW SESSION
+Apr 03, 2025 23:42:00.23 [22672:26224:0403/234200.213:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 23:42:00.71 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 03, 2025 23:42:00.71 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 03, 2025 23:42:24.36 [22672:26224:0403/234224.369:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 23:43:11.27 [22672:26224:0403/234311.274:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 23:45:03.20 [22672:26224:0403/234503.208:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 23:48:17.52 [22672:26224:0403/234817.524:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 03, 2025 23:55:13.58 [22672:26224:0403/235513.586:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 24:08:53.45 [22672:7572:0404/000853.456:ERROR:interface_endpoint_client.cc(725)] Message 5 rejected by interface blink.mojom.WidgetHost
+Apr 04, 2025 24:08:58.03 [22672:7572:0404/000858.032:ERROR:interface_endpoint_client.cc(725)] Message 5 rejected by interface blink.mojom.WidgetHost
+Apr 04, 2025 24:30:34.81 [5848:2640:0404/003034.812:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 24:30:35.30 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 04, 2025 24:30:35.32 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 04, 2025 24:30:59.44 [5848:2640:0404/003059.446:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Apr 04, 2025 24:38:03.98 NEW SESSION
+Apr 04, 2025 24:38:03.98 [17336:21948:0404/003803.982:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 24:38:04.86 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 04, 2025 24:38:04.87 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 04, 2025 24:38:29.80 [17336:21948:0404/003829.808:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 24:39:24.53 [17336:21948:0404/003924.537:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 24:40:48.77 [17336:21948:0404/004048.774:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Apr 04, 2025 19:24:42.08 NEW SESSION
+Apr 04, 2025 19:24:42.12 [6312:22096:0404/192442.078:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 19:27:14.41 [1136:22356:0404/192714.418:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 19:27:15.42 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 04, 2025 19:27:15.46 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 04, 2025 19:29:01.03 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 04, 2025 19:29:01.03 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 04, 2025 19:29:01.25 [23788:7024:0404/192901.256:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Apr 04, 2025 22:51:49.41 NEW SESSION
+Apr 04, 2025 22:51:49.42 [13984:16752:0404/225149.412:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 22:51:50.01 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 04, 2025 22:51:50.02 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 04, 2025 22:52:14.41 [13984:16752:0404/225214.411:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 22:53:10.84 [13984:16752:0404/225310.846:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 22:54:56.23 [13984:16752:0404/225456.230:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 22:57:56.36 [13984:16752:0404/225756.368:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 23:04:07.84 [13984:16752:0404/230407.847:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 04, 2025 23:37:10.96 [13984:16752:0404/233710.959:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Apr 04, 2025 23:41:55.38 [13984:16752:0404/234155.385:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+Apr 04, 2025 23:47:06.05 [13984:11380:0404/234706.055:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+
+Apr 08, 2025 23:59:36.56 NEW SESSION
+Apr 08, 2025 23:59:36.57 [22804:9832:0408/235936.564:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 08, 2025 23:59:37.14 Created TensorFlow Lite XNNPACK delegate for CPU.
+Apr 08, 2025 23:59:37.17 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Apr 09, 2025 24:00:05.17 [22804:9832:0409/000005.177:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 09, 2025 24:00:49.08 [22804:9832:0409/000049.081:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Apr 09, 2025 24:02:40.78 [22804:9832:0409/000240.782:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+May 02, 2025 14:22:39.41 NEW SESSION
+May 02, 2025 14:22:39.45 [18664:25836:0502/142239.411:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 14:22:39.94 Created TensorFlow Lite XNNPACK delegate for CPU.
+May 02, 2025 14:22:39.95 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+May 02, 2025 14:23:03.47 [18664:25836:0502/142303.478:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 14:23:34.58 [18664:23044:0502/142334.586:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+May 02, 2025 14:23:47.64 [18664:25836:0502/142347.642:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 14:25:26.42 [18664:25836:0502/142526.427:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 14:28:18.47 [18664:25836:0502/142818.478:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 14:33:23.64 [18664:23044:0502/143323.640:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+May 02, 2025 14:35:22.99 [18664:25836:0502/143522.996:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 14:42:16.58 [18664:25836:0502/144216.585:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+May 02, 2025 14:46:28.90 [18664:25836:0502/144628.902:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -7
+May 02, 2025 03:40:45.78 [18664:2484:0502/034045.778:ERROR:cpu_probe_win.cc(134)] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+May 02, 2025 03:40:59.36 [18664:2484:0502/034059.369:ERROR:cpu_probe_win.cc(134)] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+May 02, 2025 03:44:10.82 [18664:2484:0502/034410.824:ERROR:cpu_probe_win.cc(134)] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+May 02, 2025 16:01:06.41 [18664:23044:0502/160106.412:ERROR:device_event_log_impl.cc(202)] [16:01:06.412] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+May 02, 2025 16:16:21.68 [18664:23044:0502/161621.678:ERROR:device_event_log_impl.cc(202)] [16:16:21.678] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+May 02, 2025 16:22:00.13 [18664:23044:0502/162200.116:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:22:00.27 [18664:23044:0502/162200.181:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:22:00.27 [18664:23044:0502/162200.193:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:22:00.28 [18664:23044:0502/162200.200:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:22:01.85 [18664:23044:0502/162201.711:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:22:02.07 [18664:23044:0502/162201.711:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:22:02.07 [18664:23044:0502/162201.711:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:23:04.18 [18664:23044:0502/162304.184:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:29:25.20 [18664:23044:0502/162925.202:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:29:25.32 [18664:23044:0502/162925.329:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:32:19.33 [18664:23044:0502/163219.330:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:32:19.63 [18664:23044:0502/163219.633:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:48:26.98 [18664:23044:0502/164826.979:ERROR:fallback_task_provider.cc(126)] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/739782.
+May 02, 2025 16:48:51.47 [18664:25836:0502/164851.476:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 17:27:41.79 [18664:23044:0502/172741.798:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+May 02, 2025 17:52:56.14 [18664:23044:0502/175256.147:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+May 02, 2025 17:53:06.60 [18664:23044:0502/175306.607:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+May 02, 2025 17:57:24.93 [18664:23044:0502/175724.928:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+May 02, 2025 18:12:00.12 [18664:25836:0502/181200.124:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+May 02, 2025 18:12:07.54 [18664:25836:0502/181207.538:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+May 02, 2025 18:31:16.03 [18664:25836:0502/183116.031:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+May 02, 2025 18:42:30.67 [18664:25836:0502/184230.673:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+May 02, 2025 18:48:33.19 [18664:23044:0502/184833.197:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+May 02, 2025 19:03:46.28 [18664:25836:0502/190346.282:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+May 02, 2025 19:19:46.27 [18664:25836:0502/191946.265:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+May 02, 2025 19:23:46.55 [18664:25836:0502/192346.409:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -7
+May 02, 2025 19:31:46.27 [18664:25836:0502/193146.272:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+May 02, 2025 19:49:40.52 [18664:25836:0502/194940.437:ERROR:connection_factory_impl.cc(434)] Failed to connect to MCS endpoint with error -105
+May 02, 2025 19:50:10.23 [18664:25836:0502/195010.216:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 19:50:40.17 [18664:25836:0502/195040.178:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 19:51:32.19 [18664:25836:0502/195132.194:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 19:52:57.34 [18664:25836:0502/195257.345:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 19:55:41.28 [18664:25836:0502/195541.282:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+May 02, 2025 20:03:26.76 [18664:25836:0502/200326.761:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+
+Nov 21, 2025 14:58:38.74 NEW SESSION
+Nov 21, 2025 14:58:38.81 [2480:6232:1121/145838.732:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Nov 21, 2025 14:58:40.45 Created TensorFlow Lite XNNPACK delegate for CPU.
+Nov 21, 2025 14:59:04.82 [2480:6232:1121/145904.822:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Nov 21, 2025 14:59:59.49 [2480:6232:1121/145959.497:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Nov 21, 2025 15:01:52.69 [2480:6232:1121/150152.697:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Nov 21, 2025 15:04:42.74 [2480:6232:1121/150442.747:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+Nov 21, 2025 15:39:41.02 [2480:6232:1121/153941.026:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Nov 21, 2025 15:39:42.58 [2480:6232:1121/153942.580:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Nov 21, 2025 16:45:10.45 [2480:6232:1121/164510.449:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -106
+Nov 21, 2025 18:52:46.46 [2480:24768:1121/185246.467:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Nov 21, 2025 18:54:34.52 [2480:1804:1121/185434.512:ERROR:components\device_event_log\device_event_log_impl.cc:198] [18:54:34.512] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+
+Dec 24, 2025 17:19:42.97 NEW SESSION
+Dec 24, 2025 17:19:43.05 Created TensorFlow Lite XNNPACK delegate for CPU.
+Dec 24, 2025 17:19:43.86 [23504:12640:1224/171943.863:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 24, 2025 17:20:07.59 [23504:12640:1224/172007.591:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 24, 2025 17:21:07.77 [23504:12640:1224/172107.773:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 24, 2025 17:23:05.87 [23504:12640:1224/172305.871:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 24, 2025 17:26:42.89 [23504:12640:1224/172642.892:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 24, 2025 17:32:49.07 [23504:12640:1224/173249.070:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 24, 2025 18:18:43.47 [23504:8540:1224/181843.466:ERROR:components\device_event_log\device_event_log_impl.cc:198] [18:18:43.466] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Dec 24, 2025 18:23:30.81 [23504:12640:1224/182330.811:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 24, 2025 18:52:22.03 [23504:12640:1224/185222.038:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -109
+Dec 24, 2025 21:16:44.76 [23504:12640:1224/211644.656:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 24, 2025 21:16:45.01 [23504:22508:1224/211645.012:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NETWORK_IO_SUSPENDED)
+Dec 25, 2025 01:42:16.88 [23504:12640:1225/014216.882:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 25, 2025 01:42:24.48 [23504:12640:1225/014224.321:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 25, 2025 01:56:13.12 [23504:12640:1225/015613.119:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 25, 2025 04:19:02.01 [23504:12640:1225/041902.018:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 26, 2025 13:26:40.95 [23504:12640:1226/132640.953:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 26, 2025 13:27:04.04 [23504:12640:1226/132704.044:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 26, 2025 13:28:01.06 [23504:12640:1226/132801.064:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 26, 2025 13:29:44.22 [23504:12640:1226/132944.225:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 13:33:28.64 [23504:12640:1226/133328.642:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 26, 2025 13:33:30.19 [23504:12640:1226/133330.198:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 26, 2025 13:36:47.38 [23504:12640:1226/133647.372:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 26, 2025 13:42:34.75 [23504:12640:1226/134234.751:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 26, 2025 13:42:43.23 [23504:12640:1226/134243.229:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 13:51:37.07 [23504:12640:1226/135137.071:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Dec 26, 2025 13:54:18.99 [23504:8540:1226/135418.990:ERROR:components\device_event_log\device_event_log_impl.cc:198] [13:54:18.990] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Dec 26, 2025 15:02:03.86 [23504:12640:1226/150203.849:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 15:02:06.05 [23504:12640:1226/150206.058:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 15:02:54.59 [23504:12640:1226/150253.569:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 15:02:55.05 [23504:12640:1226/150255.051:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 15:04:01.16 [23504:12640:1226/150401.169:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 17:55:44.12 [23504:12640:1226/175544.123:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Dec 26, 2025 18:55:44.47 [23504:12640:1226/185544.470:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 26, 2025 23:33:18.83 [23504:12640:1226/233318.830:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Dec 27, 2025 24:20:14.94 [23504:12640:1227/002014.939:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 02:48:33.84 [23504:12640:1227/024833.843:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 27, 2025 02:48:40.59 [23504:12640:1227/024840.592:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 02:49:03.62 [23504:12640:1227/024903.626:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Dec 27, 2025 05:07:14.71 [23504:12640:1227/050714.716:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 27, 2025 05:07:14.71 [23504:12640:1227/050714.716:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Dec 27, 2025 05:07:14.73 [23504:15548:1227/050714.735:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Dec 27, 2025 16:15:31.19 [23504:12640:1227/161531.179:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 27, 2025 16:15:37.22 [23504:12640:1227/161537.220:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 27, 2025 16:19:19.38 [23504:12640:1227/161919.384:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 27, 2025 16:20:48.46 [23504:12640:1227/162048.459:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 16:23:06.87 [23504:12640:1227/162306.870:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -109
+Dec 27, 2025 16:24:17.81 [23504:8540:1227/162417.817:ERROR:components\device_event_log\device_event_log_impl.cc:198] [16:24:17.818] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Dec 27, 2025 16:26:36.08 [23504:12640:1227/162636.084:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 27, 2025 16:53:48.50 [23504:12640:1227/165348.495:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 16:55:16.73 [23504:12640:1227/165516.732:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 27, 2025 17:00:18.50 [23504:12640:1227/170018.502:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 17:10:48.36 [23504:22508:1227/171048.361:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 27, 2025 17:12:48.46 [23504:12640:1227/171248.458:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 17:35:05.73 [23504:12640:1227/173505.735:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 27, 2025 17:40:46.14 [23504:22508:1227/174046.143:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 27, 2025 17:44:48.51 [23504:12640:1227/174448.512:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 17:49:41.49 [23504:22508:1227/174941.494:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 27, 2025 18:30:50.08 [23504:12640:1227/183050.083:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 18:31:04.81 [23504:12640:1227/183104.814:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 27, 2025 18:49:45.49 [23504:12640:1227/184945.496:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 27, 2025 21:17:13.09 [23504:12640:1227/211713.092:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 27, 2025 21:17:13.97 [23504:26724:1227/211713.977:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NETWORK_IO_SUSPENDED)
+Dec 28, 2025 24:04:33.32 [23504:12640:1228/000433.319:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 28, 2025 24:04:33.87 [23504:18992:1228/000433.870:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NETWORK_CHANGED)
+Dec 28, 2025 24:07:15.53 [23504:22508:1228/000715.533:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:07:48.66 [23504:12640:1228/000748.660:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 28, 2025 24:16:06.83 [23504:12640:1228/001606.831:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 28, 2025 24:17:56.75 [23504:8540:1228/001756.749:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:17:56.749] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Dec 28, 2025 24:30:40.06 [23504:22508:1228/003040.054:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:35:48.12 [23504:22508:1228/003548.120:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:49:07.81 [23504:22508:1228/004907.811:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:49:44.20 [23504:22508:1228/004944.204:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:49:53.31 [23504:22508:1228/004953.311:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:50:03.42 [23504:22508:1228/005003.425:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:50:12.51 [23504:22508:1228/005012.510:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:50:38.79 [23504:22508:1228/005038.795:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:52:14.74 [23504:22508:1228/005214.746:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:57:17.24 [23504:22508:1228/005717.245:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:57:41.51 [23504:22508:1228/005741.508:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 24:58:19.26 [23504:12640:1228/005819.262:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 28, 2025 01:04:29.02 [23504:12640:1228/010429.024:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 28, 2025 01:25:43.90 [23504:12640:1228/012542.713:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 28, 2025 01:25:53.24 [23504:12640:1228/012553.248:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 28, 2025 01:49:13.55 [23504:12640:1228/014913.550:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 28, 2025 12:45:01.94 [23504:5164:1228/124501.725:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_TIMED_OUT)
+Dec 28, 2025 12:45:09.68 [23504:12640:1228/124509.653:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 28, 2025 12:45:36.09 [23504:12640:1228/124536.086:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 28, 2025 12:45:38.83 [23504:22508:1228/124538.834:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 28, 2025 12:46:33.39 [23504:12640:1228/124633.390:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 28, 2025 12:48:16.33 [23504:12640:1228/124816.324:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 28, 2025 12:52:04.80 [23504:12640:1228/125204.806:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 28, 2025 12:58:55.94 [23504:12640:1228/125855.941:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 28, 2025 13:16:19.03 [23504:8540:1228/131619.012:ERROR:components\device_event_log\device_event_log_impl.cc:198] [13:16:19.011] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Dec 28, 2025 13:17:17.22 [23504:12640:1228/131717.209:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 28, 2025 13:17:24.86 [23504:12640:1228/131724.865:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -109
+Dec 28, 2025 13:37:13.79 [23504:12640:1228/133713.788:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 29, 2025 14:58:54.86 [23504:12640:1229/145854.742:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 29, 2025 14:58:55.29 [23504:12640:1229/145854.777:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 29, 2025 14:59:15.24 [23504:12640:1229/145915.236:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 29, 2025 15:00:03.61 [23504:12640:1229/150003.441:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 29, 2025 15:01:36.55 [23504:12640:1229/150136.546:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 29, 2025 15:04:27.91 [23504:12640:1229/150427.914:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 29, 2025 15:05:53.57 [23504:12640:1229/150553.575:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 29, 2025 15:35:54.18 [23504:12640:1229/153554.177:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Dec 29, 2025 15:35:54.22 [23504:12640:1229/153554.229:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Dec 29, 2025 17:23:00.42 [23504:12640:1229/172300.287:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 30, 2025 15:16:58.96 [23504:12640:1230/151658.920:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 30, 2025 15:16:59.83 [23504:7876:1230/151659.371:ERROR:components\sync\engine\get_updates_processor.cc:270] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_SOCKET_NOT_CONNECTED)
+Dec 30, 2025 15:16:59.83 [23504:12640:1230/151659.509:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Dec 30, 2025 15:16:59.83 [23504:12640:1230/151659.511:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Dec 30, 2025 15:17:00.11 [23504:12640:1230/151659.511:ERROR:google_apis\gcm\engine\registration_request.cc:275] Registration URL fetching failed.
+Dec 30, 2025 15:18:38.73 [23504:12640:1230/151838.725:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 30, 2025 15:19:08.82 [23504:12640:1230/151908.824:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 30, 2025 15:20:03.51 [23504:12640:1230/152003.515:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 30, 2025 15:21:53.68 [23504:12640:1230/152153.680:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 30, 2025 15:25:11.37 [23504:12640:1230/152511.360:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: DEPRECATED_ENDPOINT
+Dec 30, 2025 15:32:12.64 [23504:12640:1230/153212.625:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error message: QUOTA_EXCEEDED
+Dec 30, 2025 16:27:58.68 [23504:12640:1230/162758.658:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 30, 2025 16:28:01.08 [23504:12640:1230/162801.085:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -15
+Dec 30, 2025 16:28:39.14 [23504:12640:1230/162839.147:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 30, 2025 16:29:43.56 [23504:12640:1230/162943.563:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 30, 2025 16:44:08.38 [23504:12640:1230/164408.383:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Dec 30, 2025 16:57:08.01 [23504:12640:1230/165708.017:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 30, 2025 17:04:30.41 [23504:12640:1230/170430.412:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Dec 30, 2025 17:10:29.92 [23504:8540:1230/171029.911:ERROR:components\device_event_log\device_event_log_impl.cc:198] [17:10:29.912] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Dec 30, 2025 17:18:56.63 [23504:22508:1230/171856.631:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 30, 2025 17:29:37.51 [23504:22508:1230/172937.510:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)
+Dec 30, 2025 17:31:38.58 [23504:12640:1230/173138.584:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Dec 30, 2025 17:58:31.06 [23504:22508:1230/175831.060:ERROR:components\system_cpu\cpu_probe_win.cc:134] PdhGetFormattedCounterValue failed: Error (0x13D) while retrieving error. (0x800007D6)

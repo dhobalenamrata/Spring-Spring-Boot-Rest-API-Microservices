@@ -1,0 +1,4 @@
+127.0.0.1 - - [31/Dec/2025:17:10:10 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [31/Dec/2025:17:10:10 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/ HTTP/1.1" 500 42
+0:0:0:0:0:0:0:1 - - [31/Dec/2025:17:10:11 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+127.0.0.1 - - [31/Dec/2025:17:10:29 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 234

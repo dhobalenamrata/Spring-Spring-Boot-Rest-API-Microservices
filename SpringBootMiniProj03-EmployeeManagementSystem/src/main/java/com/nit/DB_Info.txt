@@ -1,0 +1,18 @@
+
+SQL> create table EmployeeDataSource (Id number(10), name varchar2(50), designation varchar2(25), salary number(10, 2), deptNo number(10));
+
+Table created.
+
+SQL> desc employeeDatasource;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ ID                                                 NUMBER(10)
+ NAME                                               VARCHAR2(50)
+ DESIGNATION                                        VARCHAR2(25)
+ SALARY                                             NUMBER(10,2)
+ DEPTNO                                             NUMBER(10)
+
+SQL>
+
+
+

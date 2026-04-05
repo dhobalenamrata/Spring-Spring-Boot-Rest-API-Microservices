@@ -1,0 +1,44 @@
+<%@ page isELIgnored="false"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1 align="center">Student Registration Form</h1>
+	
+	<form action="register" method="post">
+		<table align="center">
+			<tr>
+				<td>Student number ::</td>
+				<td><input type="text" name="sno"/></td>
+			</tr>			
+			<tr>
+				<td>Student Name ::</td>
+				<td><input type="text" name="sname"/></td>
+			</tr>
+			
+			<tr>
+				<td>Student Address ::</td>
+				<td><input type="text" name="sadd" /></td>
+			</tr>
+			
+			<tr>
+				<td>Student Average ::</td>
+				<td><input type="text" name="avg"/></td>
+			</tr>
+			
+			<tr>
+				<td colspan="2" align="center"> <input type="submit" value="Register"></td>
+				
+			</tr>
+			
+		</table>
+		
+	</form>
+	
+
+
+</body>
+</html>

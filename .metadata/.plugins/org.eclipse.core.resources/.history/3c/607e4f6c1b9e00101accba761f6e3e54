@@ -1,0 +1,19 @@
+package com.nit.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class StudentOperationsController {
+	@GetMapping("/")
+	public String showHomePage() {
+		//return LVN
+		return "welcome";
+	}
+	
+	@GetMapping("/register")
+	public String showFormPage(){
+		//return LVN
+		return "stud_register_form";
+	}
+}

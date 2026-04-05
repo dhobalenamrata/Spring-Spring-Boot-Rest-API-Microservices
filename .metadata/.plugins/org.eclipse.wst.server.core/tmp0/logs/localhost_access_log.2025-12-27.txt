@@ -1,0 +1,8 @@
+0:0:0:0:0:0:0:1 - - [27/Dec/2025:16:24:22 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/swagger-ui/swagger-initializer.js HTTP/1.1" 200 662
+0:0:0:0:0:0:0:1 - - [27/Dec/2025:16:24:23 +0530] "GET /BootRestProj11-MiniProject-ActorAPI-SwaggerAPI/v3/api-docs HTTP/1.1" 500 159
+127.0.0.1 - - [27/Dec/2025:17:49:31 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [27/Dec/2025:17:49:33 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/ HTTP/1.1" 500 42
+0:0:0:0:0:0:0:1 - - [27/Dec/2025:17:49:52 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+0:0:0:0:0:0:0:1 - - [27/Dec/2025:17:51:57 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+127.0.0.1 - - [27/Dec/2025:17:56:43 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122
+127.0.0.1 - - [27/Dec/2025:18:11:39 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 122

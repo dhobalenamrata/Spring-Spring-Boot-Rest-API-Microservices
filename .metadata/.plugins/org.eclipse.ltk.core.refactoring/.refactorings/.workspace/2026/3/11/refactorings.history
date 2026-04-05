@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;BootMSProj10-EurekaServer-CircuteBreaker&apos; to &apos;BootMSProj10-EurekaServer-CircuitBreaker&apos;" description="Rename resource &apos;BootMSProj10-EurekaServer-CircuteBreaker&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/BootMSProj10-EurekaServer-CircuteBreaker" name="BootMSProj10-EurekaServer-CircuitBreaker" stamp="1773153676104" updateReferences="true"/>
+</session>

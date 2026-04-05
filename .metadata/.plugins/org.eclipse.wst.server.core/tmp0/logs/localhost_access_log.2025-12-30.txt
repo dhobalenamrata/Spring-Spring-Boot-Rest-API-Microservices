@@ -1,0 +1,7 @@
+127.0.0.1 - - [30/Dec/2025:17:12:17 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [30/Dec/2025:17:12:18 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/ HTTP/1.1" 500 42
+127.0.0.1 - - [30/Dec/2025:17:21:57 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 234
+0:0:0:0:0:0:0:1 - - [30/Dec/2025:17:23:31 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/ HTTP/1.1" 500 42
+127.0.0.1 - - [30/Dec/2025:17:23:49 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 234
+127.0.0.1 - - [30/Dec/2025:17:25:03 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 234
+127.0.0.1 - - [30/Dec/2025:17:26:27 +0530] "GET /BootRestProj10-MiniProject-ActorAPI-ControllerAdvice/actor-api/all HTTP/1.1" 200 234

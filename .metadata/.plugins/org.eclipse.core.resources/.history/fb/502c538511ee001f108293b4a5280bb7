@@ -1,0 +1,13 @@
+spring.application.name=SpringBootMiniProj04-EmployeeManagementSystem
+
+# Oracle Database information here
+#spring.datasource.driver-class-name=oracle.jdbc.driver.OracleDriver
+#spring.datasource.url=jdbc:oracle:thin:@localhost:1521:orcl
+#spring.datasource.username=c##namrata
+#spring.datasource.password=namuuu
+
+# MySQL DataBase information here
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.datasource.url=jdbc:mysql:///sys
+spring.datasource.username=root
+spring.datasource.password=root

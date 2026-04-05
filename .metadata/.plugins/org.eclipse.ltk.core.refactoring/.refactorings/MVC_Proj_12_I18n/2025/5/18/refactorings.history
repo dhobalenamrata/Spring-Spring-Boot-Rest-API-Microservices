@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;welcome.jsp&apos; to &apos;welcome.jsp&apos;&#x0D;&#x0A;- Original project: &apos;MVC_Proj_12_I18n&apos;&#x0D;&#x0A;- Destination element: &apos;welcome.jsp&apos;&#x0D;&#x0A;- Original element: &apos;welcome.jsp&apos;" description="Copy file" element1="src/main/webapp/WEB-INF/pages/welcome.jsp" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1746257607366" target="/MVC_Proj_12_I18n/src/main/webapp/WEB-INF/pages/welcome.jsp" units="0" version="1.0"/>
+</session>

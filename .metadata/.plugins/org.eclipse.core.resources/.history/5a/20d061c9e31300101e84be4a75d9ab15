@@ -1,0 +1,19 @@
+package com.nit.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.nit.entity.Doctor;
+
+@Service
+public class DoctorMgmtServiceImpl implements IDoctorMgmtService {
+	private 
+	
+	@Override
+	public List<Doctor> showAllDoctors() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

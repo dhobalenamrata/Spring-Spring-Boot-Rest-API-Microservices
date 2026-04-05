@@ -1,0 +1,40 @@
+<html xmlns:th="http://www.thymeleaf.org">
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Register Form</title>
+	</head>
+	<body>
+		<h1 align="center">Edit Doctor Form</h1>
+		
+		<form th:action="@{/doctor-api/edit}" th:object="${doctor}" method="POST">
+			<table align="center" bgcolor="cyan">
+				<tr>
+					<td>Doctor Id :</td>
+					<td><input type="text" th:field="*{doc_id}" readonly="true" /> </td>
+				</tr>
+				<tr>
+				<tr>
+					<td>Doctor Name :</td>
+					<td><input type="text" th:field="*{doc_name}" /> </td>
+				</tr>
+				<tr>
+					<td>Doctor Income :</td>
+					<td><input type="text" th:field="*{income}" /> </td>
+				</tr>
+				<tr>
+					<td>Doctor Specification :</td>
+					<td><input type="text" th:field="*{doc_specification}" /> </td>
+				</tr>
+				<tr>
+					<td><input type="submit" value="Edit Doctor"/></td>
+					<td><input type="reset" value="Cancel" /> </td>
+				</tr>
+			</table>
+		</form>		
+		
+		
+	</body>
+</html>

@@ -1,0 +1,11 @@
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:03:12:49 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/9 HTTP/1.1" 500 44
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:03:17:28 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/6 HTTP/1.1" 200 123
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:03:17:35 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/1 HTTP/1.1" 500 44
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:03:17:39 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/4 HTTP/1.1" 500 44
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:03:17:42 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/5 HTTP/1.1" 500 44
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:03:17:46 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/7 HTTP/1.1" 200 121
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:12:36:04 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/555555/999999 HTTP/1.1" 200 459
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:12:36:32 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/555555/999999 HTTP/1.1" 200 459
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:18:43:27 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/update HTTP/1.1" 405 161
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:18:43:50 +0530] "PUT /BootRestProj09-MiniProject-ActorAPI/actor-api/update HTTP/1.1" 200 30
+0:0:0:0:0:0:0:1 - - [01/Dec/2025:18:44:04 +0530] "GET /BootRestProj09-MiniProject-ActorAPI/actor-api/find/2 HTTP/1.1" 200 121

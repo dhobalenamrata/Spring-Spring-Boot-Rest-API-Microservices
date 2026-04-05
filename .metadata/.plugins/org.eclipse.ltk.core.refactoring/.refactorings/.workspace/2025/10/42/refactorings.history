@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MVC_Proj_16_MiniProjectCRUD-Themeleaf&apos; to &apos;MVC_Proj_16_MiniProjectCRUD-Thymeleaf&apos;" description="Rename resource &apos;MVC_Proj_16_MiniProjectCRUD-Themeleaf&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/MVC_Proj_16_MiniProjectCRUD-Themeleaf" name="MVC_Proj_16_MiniProjectCRUD-Thymeleaf" stamp="1760371356513" updateReferences="true"/>
+</session>
